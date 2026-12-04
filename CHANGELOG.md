@@ -26,12 +26,14 @@
 - `SKILL.md`：單檔兜底同步加入罐頭式反應鏡頭規則；只演情緒且作者未提供的行為預設刪除，不得換成同族句型；作者明確提供且刪掉會損失時間、對話、現場、關係或行動資訊時放行。
 - `evals/run-eval.md`：評測說明與指令同步更新為 42 條（27 SF ＋ 15 SNF）。
 - `README.md`：benchmark 徽章、用例總數與 SF／SNF 計數同步更新為 42 條（27＋15）。
+- `SKILL.md`：單檔兜底規則的編號清單欄位與「強制規則」對齊為四欄固定順序（觸發位置／原句／為什麼要改／建議怎麼改），並修正「自動化工作流模式」事後摘要措辭，避免與四欄清單衝突（[#12](https://github.com/Raymondhou0917/speak-human-tw/issues/12)）。
 
 ### Tested
 
 - OpenCode 1.19.5 在隔離的 HOME 逐字執行 `install/opencode.md` 的 macOS 指令：`opencode debug skill` 列出 `speak-human-tw`，`opencode debug config` 註冊 `/speak-human-tw` 指令，`git pull` 更新正常；另確認裝在 `~/.claude/skills/` 時 OpenCode 也讀得到。npm 打包版 1.6.5 與 1.6.6 的檔案清單比對，確認 1.6.6 缺插件檔。Windows 指令未在 Windows 實機跑過。
 - 人工核對 SF-27 的兩種罐頭結構都應刪除、SNF-15 的「我愣了一下」因交代對話中斷與關係變化應原樣放行；未執行完整雙模型評測。
 - 人工核對新列的表格格式與全形標點與既有列一致，替換表列數由 41 增為 42；本次只新增詞表資料，未執行完整雙模型評測。
+- 人工核對 `SKILL.md`「強制規則」、「事後摘要」與「單檔兜底規則」三處欄位定義與全文關鍵字搜尋結果一致。
 
 ### Notes
 
